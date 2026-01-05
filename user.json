@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Amit",
+    "city": "Delhi"
+  },
+  {
+    "id": 2,
+    "name": "Sara",
+    "city": "Pune"
+  },
+  {
+    "id": 3,
+    "name": "John",
+    "city": "Delhi"
+  },
+  {
+    "id": 4,
+    "name": "Nishant",
+    "city": "Mumbai"
+  },
+  {
+    "id": 5,
+    "name": "John Doe",
+    "city": "Agra"
+  }
+]
